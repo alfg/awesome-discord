@@ -39,6 +39,7 @@
 - [Baron](https://baronbot.github.io/) - League of Legends Discord bot.
 
 ### Apps
+- [NullSec Discord Shield](https://github.com/bad-antics/nullsec-discord-shield) - Token hardening and anti-theft protection with encrypted vault and grabber detection.
 - [BetterDiscord](https://github.com/Jiiks/BetterDiscordApp) - Better Discord App enhances Discord desktop app with new features.
 
 ### Themes
